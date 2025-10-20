@@ -1,0 +1,12 @@
+[
+    {
+        "judge": "Demo_CauseList_1",
+        "pdf_file": "data/cause_lists\\Demo_CauseList_1.pdf",
+        "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+    },
+    {
+        "judge": "Demo_CauseList_2",
+        "pdf_file": "data/cause_lists\\Demo_CauseList_2.pdf",
+        "url": "https://www.adobe.com/support/products/enterprise/knowledgecenter/media/c4611_sample_explain.pdf"
+    }
+]
